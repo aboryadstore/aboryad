@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#eee5d8">
+<title>Abou Ryad | Home Services & Finishing</title>
+<style>
+:root{--cream:#f3ede4;--paper:#faf7f1;--sand:#e6d8c6;--tan:#b89572;--brown:#76583f;--dark:#30251d;--muted:#827466;--line:rgba(92,68,48,.15);--glass:rgba(255,252,247,.68);--shadow:0 18px 55px rgba(70,48,29,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--dark);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}.nav{position:sticky;top:12px;z-index:20;margin:12px auto 0;width:min(1180px,calc(100% - 28px));padding:12px 16px;border:1px solid rgba(255,255,255,.7);border-radius:22px;background:rgba(250,247,241,.76);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 8px 30px rgba(70,48,29,.07);display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:850;letter-spacing:.12em;font-size:15px}.brand span{display:block;font-size:9px;letter-spacing:.22em;color:var(--muted);font-weight:600}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{font-size:13px;text-decoration:none;color:var(--muted);font-weight:650}.navlinks a:hover{color:var(--dark)}.nav-actions{display:flex;gap:8px;align-items:center}.lang,.menu-btn{border:1px solid var(--line);background:rgba(255,255,255,.45);border-radius:999px;padding:9px 13px;color:var(--dark);font-weight:700;font-size:12px}.menu-btn{display:none}.hero{padding:82px 0 54px;display:grid;grid-template-columns:1.02fr .98fr;gap:46px;align-items:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:var(--brown);font-size:11px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:#9a7958;box-shadow:0 0 0 5px rgba(154,121,88,.13)}h1{font-size:clamp(44px,6vw,76px);line-height:.99;letter-spacing:-.065em;margin:20px 0 22px;font-weight:780;max-width:650px}h1 em{font-style:normal;color:var(--brown)}.hero p{max-width:500px;color:var(--muted);font-size:16px;line-height:1.8}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{border:0;border-radius:999px;padding:14px 21px;font-weight:750;font-size:13px;transition:.25s;display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none}.btn:hover{transform:translateY(-2px)}.primary{background:var(--dark);color:#fff;box-shadow:0 10px 25px rgba(48,37,29,.18)}.secondary{background:rgba(255,255,255,.55);color:var(--dark);border:1px solid var(--line)}.hero-visual{position:relative;min-height:430px;border-radius:34px;overflow:hidden;background:linear-gradient(145deg,#bda58b,#77604c);box-shadow:var(--shadow)}.hero-visual img{width:100%;height:430px;object-fit:cover;display:block;filter:saturate(.78)}.hero-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(30,23,18,.48))}.hero-note{position:absolute;z-index:1;bottom:22px;left:24px;color:white}.hero-note strong{display:block;font-size:21px}.hero-note small{opacity:.82;letter-spacing:.12em;text-transform:uppercase;font-size:10px}.floating-chip{position:absolute;z-index:2;right:18px;top:18px;padding:12px 15px;border:1px solid rgba(255,255,255,.55);background:rgba(250,247,241,.76);backdrop-filter:blur(14px);border-radius:16px;font-size:11px;font-weight:800;color:var(--dark)}.section{padding:58px 0}.section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:26px}.kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--brown);font-weight:850}.section h2{font-size:clamp(30px,4vw,45px);letter-spacing:-.045em;line-height:1.08;margin:9px 0 0}.section-head p{max-width:390px;color:var(--muted);font-size:13px;line-height:1.7;margin:0}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.service-card{position:relative;overflow:hidden;min-height:245px;border:1px solid rgba(255,255,255,.8);border-radius:25px;background:#e4d6c5;box-shadow:0 9px 25px rgba(70,48,29,.045);transition:.25s;cursor:pointer}.service-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.service-card img{width:100%;height:245px;object-fit:cover;display:block;filter:saturate(.75)}.service-card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,20,12,0) 25%,rgba(30,20,12,.76))}.service-info{position:absolute;z-index:1;bottom:18px;left:20px;right:20px;color:white}.service-info h3{margin:0;font-size:22px;letter-spacing:-.03em}.service-info p{margin:4px 0 0;font-size:12px;color:rgba(255,255,255,.82)}.arrow{position:absolute;z-index:2;right:17px;bottom:20px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.86);display:grid;place-items:center;color:var(--dark);font-size:17px}.feature-band{background:#3a2d23;color:#f8f1e8;border-radius:30px;padding:34px;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center;margin:36px 0}.feature-band p{color:#cbb9a6;margin:8px 0 0;max-width:650px;font-size:14px}.feature-band h2{font-size:clamp(25px,3vw,36px);margin:0;letter-spacing:-.04em}.feature-band .btn{background:#eee2d2;color:#3a2d23}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{padding:22px;border-radius:22px;background:rgba(255,255,255,.42);border:1px solid rgba(255,255,255,.8)}.step b{display:block;font-size:12px;color:var(--brown);letter-spacing:.12em}.step h3{margin:12px 0 5px;font-size:17px}.step p{margin:0;color:var(--muted);font-size:12px;line-height:1.7}.footer{padding:38px 0 28px;border-top:1px solid var(--line);margin-top:45px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:12px}.footer strong{color:var(--dark);letter-spacing:.12em}.modal{position:fixed;inset:0;z-index:50;background:rgba(35,27,21,.45);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:18px}.modal.open{display:flex}.panel{width:min(760px,100%);max-height:90vh;overflow:auto;background:var(--paper);border:1px solid rgba(255,255,255,.8);border-radius:28px;padding:26px;box-shadow:0 25px 90px rgba(0,0,0,.22);position:relative}.close{position:absolute;right:18px;top:18px;border:1px solid var(--line);background:white;width:36px;height:36px;border-radius:50%;font-size:20px}.panel h2{font-size:30px;letter-spacing:-.04em;margin:6px 45px 5px 0}.panel-intro{color:var(--muted);font-size:13px;margin:0 0 20px}.choice-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.choice{padding:15px;border-radius:16px;background:white;border:1px solid var(--line);text-align:left;color:var(--dark);font-weight:700}.choice small{display:block;color:var(--muted);font-weight:500;margin-top:4px}.choice.selected{border-color:var(--brown);background:#f0e5d8;box-shadow:inset 0 0 0 1px var(--brown)}.field-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:11px;font-weight:800;color:var(--brown)}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:13px;padding:12px 13px;background:white;color:var(--dark);outline:none}.field textarea{min-height:80px;resize:vertical}.swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.swatch{border:2px solid transparent;border-radius:14px;padding:6px;background:white;text-align:center;font-size:10px;color:var(--muted)}.swatch i{display:block;height:52px;border-radius:9px;margin-bottom:5px}.swatch.selected{border-color:var(--brown)}.apartments{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.apt{border:1px solid var(--line);border-radius:17px;overflow:hidden;background:white}.apt img{width:100%;height:130px;object-fit:cover}.apt div{padding:12px}.apt b{font-size:14px}.apt small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}.slot{border:1px solid var(--line);background:white;border-radius:10px;padding:9px 4px;font-size:11px;font-weight:700}.slot.busy{background:#e1d9d0;color:#a39a91;text-decoration:line-through;cursor:not-allowed}.slot.selected{background:var(--dark);color:white;border-color:var(--dark)}.hint{font-size:11px;color:var(--muted);margin-top:9px}.submit-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px;flex-wrap:wrap}.notice{padding:13px 15px;background:#eee4d8;border-radius:14px;color:#70563f;font-size:12px;margin-top:15px}.result{padding:16px;border-radius:16px;background:#e8f0e7;color:#355b3a;font-size:13px;display:none;margin-top:14px}.result.show{display:block}.rtl{direction:rtl}.rtl .navlinks{direction:rtl}.rtl .hero-note{left:auto;right:24px}.rtl .service-info{left:auto;right:20px}.rtl .arrow{right:auto;left:17px}.rtl .close{right:auto;left:18px}.rtl h1,.rtl .section-head,.rtl .panel{text-align:right}
+@media(max-width:800px){.navlinks{display:none}.menu-btn{display:block}.hero{grid-template-columns:1fr;padding-top:52px;gap:26px}.hero-visual,.hero-visual img{height:340px;min-height:340px}.services{grid-template-columns:repeat(2,1fr)}.section-head{align-items:start;flex-direction:column}.feature-band{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.footer{flex-direction:column}.nav{top:7px}}
+@media(max-width:520px){.wrap{width:min(100% - 28px,1180px)}.hero{padding-top:40px}.hero p{font-size:14px}.hero-visual,.hero-visual img{height:285px;min-height:285px}.services{gap:9px}.service-card,.service-card img{height:190px;min-height:190px}.service-info{left:13px;right:13px;bottom:13px}.service-info h3{font-size:17px}.service-info p{font-size:10px}.arrow{right:10px;bottom:12px;width:29px;height:29px}.service-info{padding-right:28px}.feature-band{padding:25px}.panel{padding:21px;border-radius:22px}.choice-grid,.field-grid,.apartments{grid-template-columns:1fr}.slots{grid-template-columns:repeat(3,1fr)}.swatches{grid-template-columns:repeat(3,1fr)}.submit-row .btn{width:100%}}
+</style>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyC7PaKERYuc6MyKcRWVyFvWI3mFf52KDoQ",
+  authDomain: "abo-ryad-f5986.firebaseapp.com",
+  projectId: "abo-ryad-f5986",
+  storageBucket: "abo-ryad-f5986.firebasestorage.app",
+  messagingSenderId: "603936962058",
+  appId: "1:603936962058:web:5ab1d431a386cd681511f3"
+};
+
+if (!firebase.apps.length) {
+  firebase.initializeApp(firebaseConfig);
+}
+
+const db = firebase.firestore();
+</script>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#" style="text-decoration:none;color:inherit">ABOU RYAD<span>HOME SERVICES & FINISHING</span></a>
+  <nav class="navlinks"><a href="#services" data-en="Services" data-ar="الخدمات">Services</a><a href="#how" data-en="How it works" data-ar="كيف نعمل">How it works</a><a href="#contact" data-en="Contact" data-ar="تواصل معنا">Contact</a></nav>
+  <div class="nav-actions"><button class="lang" id="langBtn">عربي</button><button class="menu-btn" onclick="document.getElementById('services').scrollIntoView()">Explore ↓</button></div>
+</header>
+<main>
+<section class="hero wrap">
+ <div>
+  <div class="eyebrow"><span class="dot"></span><span data-en="A better way to care for your home" data-ar="طريقة أسهل للعناية بمنزلك">A better way to care for your home</span></div>
+  <h1 data-en="Your home.<br><em>Our responsibility.</em>" data-ar="منزلك أولويتنا.<br><em>ونحن نهتم بالتفاصيل.</em>">Your home.<br><em>Our responsibility.</em></h1>
+  <p data-en="From complete finishing and apartment rentals to everyday repairs, find the home service you need in one place." data-ar="من التشطيب الكامل وتأجير الشقق إلى إصلاحات المنزل اليومية، ابحث عن الخدمة التي تحتاجها في مكان واحد.">From complete finishing and apartment rentals to everyday repairs, find the home service you need in one place.</p>
+  <div class="hero-buttons"><a class="btn primary" href="#services" data-en="Explore services ↗" data-ar="اكتشف خدماتنا ↗">Explore services ↗</a><a class="btn secondary" href="#how" data-en="How it works" data-ar="كيف نعمل">How it works</a></div>
+ </div>
+ <div class="hero-visual">
+  <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85" alt="Warm modern living room">
+  <div class="floating-chip" data-en="HOME • FINISHING • CARE" data-ar="المنزل • التشطيب • الصيانة">HOME • FINISHING • CARE</div>
+  <div class="hero-note"><small data-en="Thoughtful work. Better living." data-ar="عمل متقن. حياة أفضل.">Thoughtful work. Better living.</small><strong>ABOU RYAD</strong></div>
+ </div>
+</section>
+<section class="section wrap" id="services">
+ <div class="section-head"><div><div class="kicker" data-en="What do you need?" data-ar="ماذا تحتاج؟">WHAT DO YOU NEED?</div><h2 data-en="Everything for your home,<br>in one place." data-ar="كل ما يحتاجه منزلك،<br>في مكان واحد.">Everything for your home,<br>in one place.</h2></div><p data-en="Choose a service to explore available options, tell us what you need, and send a request." data-ar="اختر الخدمة لاستكشاف الخيارات المتاحة، وأخبرنا بما تحتاجه، ثم أرسل طلبك.">Choose a service to explore available options, tell us what you need, and send a request.</p></div>
+ <div class="services">
+  <article class="service-card" onclick="openService('finishing')"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Apartment finishing"><div class="service-info"><h3 data-en="Finishing" data-ar="التشطيب">Finishing</h3><p data-en="Materials, details & complete work" data-ar="الخامات والتفاصيل والتشطيب الكامل">Materials, details & complete work</p></div><span class="arrow">↗</span></article>
+  <article class="service-card" onclick="openService('rent')"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80" alt="Apartment"><div class="service-info"><h3 data-en="Rent an apartment" data-ar="تأجير الشقق">Rent an apartment</h3><p data-en="Explore available homes" data-ar="تصفح الشقق المتاحة">Explore available homes</p></div><span class="arrow">↗</span></article>
+  <article class="service-card" onclick="openService('painting')"><img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=900&q=80" alt="Paint colors"><div class="service-info"><h3 data-en="Painting" data-ar="الدهانات">Painting</h3><p data-en="Find your color and finish" data-ar="اختر اللون والتشطيب المناسب">Find your color and finish</p></div><span class="arrow">↗</span></article>
+  <article class="service-card" onclick="openService('electrical')"><img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=900&q=80" alt="Electrical work"><div class="service-info"><h3 data-en="Electrical" data-ar="الكهرباء">Electrical</h3><p data-en="Tell us what needs fixing" data-ar="أخبرنا بالمشكلة التي تحتاج إلى إصلاح">Tell us what needs fixing</p></div><span class="arrow">↗</span></article>
+  <article class="service-card" onclick="openService('plumbing')"><img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=900&q=80" alt="Plumbing"><div class="service-info"><h3 data-en="Plumbing" data-ar="السباكة">Plumbing</h3><p data-en="Choose a plumbing issue" data-ar="اختر مشكلة السباكة">Choose a plumbing issue</p></div><span class="arrow">↗</span></article>
+  <article class="service-card" onclick="openService('quick')"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=80" alt="Home repair"><div class="service-info"><h3 data-en="Quick Fix" data-ar="إصلاحات سريعة">Quick Fix</h3><p data-en="Small jobs around the home" data-ar="إصلاحات منزلية بسيطة">Small jobs around the home</p></div><span class="arrow">↗</span></article>
+ </div>
+ <div class="feature-band"><div><h2 data-en="A small problem? Start with Quick Fix." data-ar="مشكلة بسيطة؟ ابدأ بخدمة الإصلاح السريع.">A small problem? Start with Quick Fix.</h2><p data-en="Browse common household jobs such as a faulty switch, a light fitting or a loose handle. Timing depends on the job and availability." data-ar="تصفح إصلاحات منزلية شائعة مثل المفتاح الكهربائي أو وحدة الإضاءة أو مقبض الباب. يعتمد الوقت على طبيعة العمل والتوافر.">Browse common household jobs such as a faulty switch, a light fitting or a loose handle. Timing depends on the job and availability.</p></div><button class="btn" onclick="openService('quick')" data-en="Explore Quick Fix ↗" data-ar="اكتشف الإصلاح السريع ↗">Explore Quick Fix ↗</button></div>
+</section>
+<section class="section wrap" id="how">
+ <div class="section-head"><div><div class="kicker" data-en="Simple from start to finish" data-ar="خطوات بسيطة من البداية للنهاية">SIMPLE FROM START TO FINISH</div><h2 data-en="How it works." data-ar="كيف نعمل؟">How it works.</h2></div><p data-en="A clear process that helps you explain what you need and arrange the next step." data-ar="خطوات واضحة تساعدك على تحديد احتياجك وترتيب الخطوة التالية.">A clear process that helps you explain what you need and arrange the next step.</p></div>
+ <div class="steps"><div class="step"><b>01 / CHOOSE</b><h3 data-en="Pick your service" data-ar="اختر الخدمة">Pick your service</h3><p data-en="Explore finishing, rentals, painting, electrical, plumbing or quick repairs." data-ar="استكشف التشطيب أو التأجير أو الدهانات أو الكهرباء أو السباكة أو الإصلاحات السريعة.">Explore finishing, rentals, painting, electrical, plumbing or quick repairs.</p></div><div class="step"><b>02 / TELL US</b><h3 data-en="Share the details" data-ar="أرسل التفاصيل">Share the details</h3><p data-en="Select the options that match your needs and add your location and preferred time." data-ar="حدد الخيارات المناسبة وأضف موقعك والوقت المفضل.">Select the options that match your needs and add your location and preferred time.</p></div><div class="step"><b>03 / CONFIRM</b><h3 data-en="Arrange the service" data-ar="رتب موعد الخدمة">Arrange the service</h3><p data-en="Abou Ryad reviews your request and confirms availability and details with you." data-ar="يراجع أبو رياض طلبك ويتواصل معك لتأكيد التوافر والتفاصيل.">Abou Ryad reviews your request and confirms availability and details with you.</p></div></div>
+</section>
+<section class="section wrap" id="contact" style="padding-top:20px"><div class="feature-band"><div><h2 data-en="Let's talk about your home." data-ar="لنتحدث عن منزلك.">Let's talk about your home.</h2><p data-en="Send a service request and the team can get back to you with the next steps." data-ar="أرسل طلب الخدمة وسيتواصل معك الفريق لتوضيح الخطوات التالية.">Send a service request and the team can get back to you with the next steps.</p></div><button class="btn" onclick="openService('general')" data-en="Send a request ↗" data-ar="أرسل طلبًا ↗">Send a request ↗</button></div></section>
+</main>
+<footer class="wrap footer"><div><strong>ABOU RYAD</strong><div data-en="Home services & finishing" data-ar="خدمات المنزل والتشطيب">Home services & finishing</div></div><div data-en="A first website concept • Demo content" data-ar="تصور أولي للموقع • محتوى تجريبي">A first website concept • Demo content</div><div>© <span id="year"></span> Abou Ryad</div></footer>
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="panel"><button class="close" onclick="closeModal()">×</button><div id="panelContent"></div></div></div>
+<script>
+const data={
+ finishing:{en:"Finishing",ar:"التشطيب",intro:"Choose the type of finishing work or material you want to discuss.",introAr:"اختر نوع التشطيب أو الخامة التي تريد الاستفسار عنها.",items:["Porcelain","Ceramic","Marble","Gypsum board","Carpentry","Full apartment finishing"],itemsAr:["بورسلين","سيراميك","رخام","جبس بورد","نجارة","تشطيب شقة بالكامل"]},
+ electrical:{en:"Electrical",ar:"الكهرباء",intro:"Choose the electrical issue you need help with.",introAr:"اختر مشكلة الكهرباء التي تحتاج إلى مساعدة فيها.",items:["Light or bulb not working","Switch problem","Socket problem","Circuit / power issue","New installation","Other electrical issue"],itemsAr:["لمبة أو إضاءة لا تعمل","مشكلة في المفتاح","مشكلة في المقبس","مشكلة في الكهرباء أو التيار","تركيب جديد","مشكلة كهربائية أخرى"]},
+ plumbing:{en:"Plumbing",ar:"السباكة",intro:"Choose the plumbing issue you need help with.",introAr:"اختر مشكلة السباكة التي تحتاج إلى مساعدة فيها.",items:["Leaking tap","Blocked drain","Toilet problem","Water pressure issue","Pipe leak","New installation","Other plumbing issue"],itemsAr:["تسريب في الصنبور","انسداد الصرف","مشكلة في المرحاض","مشكلة ضغط المياه","تسريب في ماسورة","تركيب جديد","مشكلة سباكة أخرى"]},
+ quick:{en:"Quick Fix",ar:"إصلاحات سريعة",intro:"Choose a small household job. The visit and repair time will be confirmed after review.",introAr:"اختر إصلاحًا منزليًا بسيطًا. سيتم تأكيد وقت الزيارة والإصلاح بعد مراجعة الطلب.",items:["Replace a light bulb","Fix / replace a switch","Door handle adjustment","Hang a picture or shelf","Small fitting / fixture","Other small repair"],itemsAr:["تغيير لمبة","إصلاح أو تغيير مفتاح","ضبط مقبض باب","تعليق صورة أو رف","تركيب قطعة أو وحدة صغيرة","إصلاح بسيط آخر"]},
+ painting:{en:"Painting",ar:"الدهانات",intro:"Explore sample shades and tell us which direction you like. Final shades depend on the paint brand and finish.",introAr:"استكشف عينات الألوان وأخبرنا بما تفضله. اللون النهائي يعتمد على نوع الدهان والتشطيب.",items:["Warm white","Ivory","Sand beige","Greige","Taupe","Soft brown"],itemsAr:["أبيض دافئ","عاجي","بيج رملي","جريج","تاوب","بني هادئ"]},
+ rent:{en:"Rent an apartment",ar:"تأجير الشقق",intro:"Browse sample listings. These are placeholders until Abou Ryad adds real apartments.",introAr:"تصفح نماذج تجريبية. هذه البيانات مؤقتة حتى يضيف أبو رياض الشقق الحقيقية.",items:[],itemsAr:[]},
+ general:{en:"Service request",ar:"طلب خدمة",intro:"Tell us what you need and Abou Ryad can get back to you.",introAr:"أخبرنا بما تحتاجه وسيتواصل معك أبو رياض.",items:[],itemsAr:[]}
+};
+let currentLang="en",selected="",currentService="";
+const $=id=>document.getElementById(id);
+function t(en,ar){return currentLang==="ar"?ar:en}
+function openService(key){currentService=key;selected="";renderPanel();$("modal").classList.add("open");document.body.style.overflow="hidden"}
+function closeModal(){$("modal").classList.remove("open");document.body.style.overflow=""}
+function renderPanel(){
+ const d=data[currentService],title=t(d.en,d.ar),intro=t(d.intro||"Tell us what you need.",d.introAr||"أخبرنا بما تحتاجه.");
+ let html=`<div class="${currentLang==="ar"?"rtl":""}"><div class="kicker">${t("ABOU RYAD SERVICES","خدمات أبو رياض")}</div><h2>${title}</h2><p class="panel-intro">${intro}</p>`;
+ if(currentService==="rent"){
+  html+=`<div class="apartments">
+   <article class="apt"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=700&q=75"><div><b>${t("Sample apartment 01","شقة تجريبية ١")}</b><small>${t("Location and price to be added","سيتم إضافة الموقع والسعر")}</small><button class="choice" style="width:100%;margin-top:9px" onclick="selectOption('Sample apartment 01')">${t("Ask about this apartment","استفسر عن الشقة")}</button></div></article>
+   <article class="apt"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=700&q=75"><div><b>${t("Sample apartment 02","شقة تجريبية ٢")}</b><small>${t("Location and price to be added","سيتم إضافة الموقع والسعر")}</small><button class="choice" style="width:100%;margin-top:9px" onclick="selectOption('Sample apartment 02')">${t("Ask about this apartment","استفسر عن الشقة")}</button></div></article>
+  </div><div class="notice">${t("Demo listings only — not real available properties.","إعلانات تجريبية فقط — ليست شققًا متاحة بالفعل.")}</div>`;
+ }else if(currentService==="painting"){
+  const colors=[["Warm white","#eee9df"],["Ivory","#e8ddc9"],["Sand beige","#cbb69a"],["Greige","#b9ad9c"],["Taupe","#8f7b68"],["Soft brown","#745b48"]];
+  html+=`<div class="swatches">${colors.map(c=>`<button class="swatch ${selected===c[0]?"selected":""}" onclick="selectOption('${c[0]}')"><i style="background:${c[1]}"></i>${t(c[0],({"Warm white":"أبيض دافئ","Ivory":"عاجي","Sand beige":"بيج رملي","Greige":"جريج","Taupe":"تاوب","Soft brown":"بني هادئ"})[c[0]])}</button>`).join("")}</div>`;
+ }else if(d.items.length){
+  html+=`<div class="choice-grid">${d.items.map((item,i)=>`<button class="choice ${selected===item?"selected":""}" onclick="selectOption('${item.replace(/'/g,"\\'")}')">${currentLang==="ar"?d.itemsAr[i]:item}<small>${t("Select this option","اختر هذا الخيار")}</small></button>`).join("")}</div>`;
+ }
+ html+=`<div class="field-grid">
+ <div class="field"><label>${t("YOUR NAME","الاسم")}</label><input id="custName" placeholder="${t("Full name","الاسم بالكامل")}"></div>
+ <div class="field"><label>${t("PHONE NUMBER","رقم الهاتف")}</label><input id="custPhone" type="tel" placeholder="01xxxxxxxxx"></div>
+ <div class="field full"><label>${t("LOCATION / ADDRESS","الموقع / العنوان")}</label><input id="custAddress" placeholder="${t("Area, street, building...","المنطقة، الشارع، رقم العقار...")}"></div>
+ <div class="field"><label>${t("PREFERRED DATE","التاريخ المفضل")}</label><input id="custDate" type="date" min="${new Date().toISOString().split("T")[0]}"></div>
+ <div class="field"><label>${t("PREFERRED TIME","الوقت المفضل")}</label><select id="custTime"><option value="">${t("Choose a time","اختر الوقت")}</option>${Array.from({length:24},(_,i)=>`<option>${String(i).padStart(2,"0")}:00</option>`).join("")}</select></div>
+ <div class="field full"><label>${t("MORE DETAILS (OPTIONAL)","تفاصيل إضافية (اختياري)")}</label><textarea id="custDetails" placeholder="${t("Describe what you need...","اكتب تفاصيل ما تحتاجه...")}"></textarea></div></div>
+ <div class="notice">${t("Payment: cash. This form creates a request only; your appointment is not confirmed until Abou Ryad contacts you.","الدفع نقدًا. هذا النموذج يرسل طلبًا فقط؛ لا يتم تأكيد الموعد إلا بعد تواصل أبو رياض معك.")}</div>
+ <div class="submit-row"><span class="hint">${t("No online payment required","لا حاجة للدفع الإلكتروني")}</span><button class="btn primary" onclick="submitRequest()">${t("Send request ↗","إرسال الطلب ↗")}</button></div><div class="result" id="result"></div></div>`;
+ $("panelContent").innerHTML=html;
+}
+  function selectOption(value){selected=value;renderPanel()}
+ async function submitRequest(){
+  const name = $("custName")?.value.trim();
+  const phone = $("custPhone")?.value.trim();
+  const address = $("custAddress")?.value.trim();
+
+  if(!name || !phone || !address){
+    alert(t(
+      "Please enter your name, phone number and location.",
+      "من فضلك أدخل الاسم ورقم الهاتف والموقع."
+    ));
+    return;
+  }
+
+  if(currentService !== "general" && !selected){
+    alert(t(
+      "Please choose an option first.",
+      "من فضلك اختر أحد الخيارات أولاً."
+    ));
+    return;
+  }
+
+  const box = $("result");
+  box.classList.add("show");
+  box.textContent = t("Sending your request...", "جارٍ إرسال طلبك...");
+
+  try {
+    await db.collection("orders").add({
+      customerName: name,
+      phone: phone,
+      address: address,
+      service: data[currentService].en,
+      choice: selected || "General enquiry",
+      details: $("custDetails")?.value.trim() || "",
+      requestedDate: $("custDate")?.value || "",
+      requestedTime: $("custTime")?.value || "",
+      createdAt: firebase.firestore.FieldValue.serverTimestamp(),
+      status: "Pending"
+    });
+
+    box.innerHTML = `<b>${t(
+      "Request sent successfully!",
+      "تم إرسال طلبك بنجاح!"
+    )}</b><br>${t(
+      "Abou Ryad has received your request.",
+      "استلم أبو رياض طلبك."
+    )}`;
+
+    selected = null;
+
+  } catch(error) {
+    console.error("Request submission failed:", error);
+    box.textContent = t(
+      "Something went wrong. Please try again.",
+      "حدث خطأ. حاول مرة أخرى."
+    );
+  }
+}
+$("langBtn").addEventListener("click",()=>{currentLang=currentLang==="en"?"ar":"en";document.documentElement.lang=currentLang;document.body.classList.toggle("rtl",currentLang==="ar");$("langBtn").textContent=currentLang==="en"?"عربي":"English";document.querySelectorAll("[data-en]").forEach(el=>el.innerHTML=el.dataset[currentLang]);});
+$("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
